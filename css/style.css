@@ -1,43 +1,147 @@
-h1 {
-    text-align: center;
-    background-color: pink;
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #222;
+    text-align: center;
+}
+
+header {
+    background-color: pink;
+    padding-bottom: 15px;
+}
+
+h1 {
+    margin: 0;
+    padding: 20px;
+}
 
 nav {
-    background-color: pink;
-    padding: 15px;
-    text-align: center;
+    padding: 10px;
 }
 
 nav a {
-    margin: 20px;
+    margin: 15px;
     text-decoration: none;
     color: black;
     font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color:white
+    color: white;
+}
+
+main {
+    padding: 25px;
+}
+
+.welcome {
+    max-width: 800px;
+    margin: auto;
 }
 
 .container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 25px;
+    margin-top: 25px;
 }
 
-.intrument {
+.instrument {
     width: 250px;
     text-align: center;
     border: 2px solid palevioletred;
-    padding: 20px;
+    padding: 15px;
     border-radius: 15px;
-    transition:  3s;
+    background-color: white;
+    transition: 0.4s;
 }
 
-,.intrument:hover {
+.instrument:hover {
     transform: scale(1.05);
+    box-shadow: 0 5px 15px gray;
 }
 
+.instrument img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 60%;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+th {
+    background-color: pink;
+}
+
+.youtube a {
+    color: palevioletred;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.youtube a:hover {
+    color: hotpink;
+}
+
+video {
+    width: 70%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+
+.music-fact {
+    background-color: white;
+    border: 2px solid palevioletred;
+    border-radius: 15px;
+    padding: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+footer {
+    background-color: pink;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive layout for phones */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        width: 95%;
+    }
+
+    video {
+        width: 95%;
+    }
+}
